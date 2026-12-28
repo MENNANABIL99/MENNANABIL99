@@ -14,7 +14,7 @@ Software tester with manual and automation testing skills, covering API, databas
 
 ## Experience
 - **Freelance Software Tester, uTest** (Jan 2025 to present): test cases, requirement analysis, bug reports
-- **Software Testing Training and Projects, DXC Technology** (from July 2025): web and API testing, test cases and bug reports in Jira
+- **Software Testing Training and Projects, Sheen Technology** (from July 2025): web and API testing, test cases and bug reports in Jira
 
 ## Certifications
 ISTQB Certified Tester Foundation Level v4 (2025) | Software Testing Diploma, Route Academy
