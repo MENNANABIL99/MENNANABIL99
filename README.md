@@ -10,7 +10,7 @@ Software tester with manual and automation testing skills, covering API, databas
 
 ## Projects
 - [Playwright-Automation-Framework](https://github.com/MENNANABIL99/Playwright-Automation-Framework): Java, Playwright and TestNG tests for the SauceDemo store, with Page Object Model. Covers login and the products page.
-- [nopCommerceAutomation1](https://github.com/MENNANABIL99/nopCommerceAutomation1): Java, Selenium WebDriver and TestNG tests for the nopCommerce demo store, with Page Object Model. Covers registration, with login page objects.
+
 
 ## Experience
 - **Freelance Software Tester, uTest** (Jan 2025 to present): test cases, requirement analysis, bug reports
